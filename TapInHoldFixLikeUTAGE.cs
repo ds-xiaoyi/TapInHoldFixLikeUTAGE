@@ -3,7 +3,7 @@ using MelonLoader;
 using Monitor;
 
 [assembly: MelonInfo(typeof(TapInHoldFixLikeUTAGE.TapInHoldFixMod), "TapInHoldFixLikeUTAGE", "1.0.0", "ds_xiaoyi")]
-[assembly: MelonGame("SEGA", "maimai DX")]
+[assembly: MelonGame(null, null)]
 
 namespace TapInHoldFixLikeUTAGE
 {
